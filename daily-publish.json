@@ -168,6 +168,11 @@
       "runId": 46208727329,
       "videoId": "3sQBy8mSWyc",
       "visibility": "public"
+    },
+    "d04-vocab-1": {
+      "date": "2026-11-28",
+      "controller": "46207953978/1",
+      "status": "dispatched"
     }
   }
 }
