@@ -180,7 +180,7 @@
     "d04-vocab-2": {
       "date": "2026-11-28",
       "controller": "46207953978/1",
-      "status": "dispatched",
+      "status": "failed",
       "runId": 46209303480
     }
   }
