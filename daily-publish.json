@@ -156,8 +156,10 @@
     "d04-dialogue-2": {
       "date": "2026-11-28",
       "controller": "46207953978/1",
-      "status": "uploading",
-      "runId": 46208422123
+      "status": "published",
+      "runId": 46208422123,
+      "videoId": "CqFlRoao5Ek",
+      "visibility": "public"
     }
   }
 }
