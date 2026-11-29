@@ -172,8 +172,10 @@
     "d04-vocab-1": {
       "date": "2026-11-28",
       "controller": "46207953978/1",
-      "status": "uploading",
-      "runId": 46209043958
+      "status": "published",
+      "runId": 46209043958,
+      "videoId": "T2tE9nkOedE",
+      "visibility": "public"
     }
   }
 }
