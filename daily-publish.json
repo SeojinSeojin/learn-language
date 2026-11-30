@@ -218,6 +218,11 @@
       "controller": "46335218226/1",
       "status": "failed",
       "runId": 46337154750
+    },
+    "d05-vocab-3": {
+      "date": "2026-11-29",
+      "controller": "46335218226/1",
+      "status": "dispatched"
     }
   }
 }
