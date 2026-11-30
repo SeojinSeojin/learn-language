@@ -216,7 +216,7 @@
     "d05-vocab-2": {
       "date": "2026-11-29",
       "controller": "46335218226/1",
-      "status": "dispatched",
+      "status": "failed",
       "runId": 46337154750
     }
   }
