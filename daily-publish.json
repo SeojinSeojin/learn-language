@@ -194,6 +194,11 @@
       "controller": "46335218226/1",
       "status": "failed",
       "runId": 46335436118
+    },
+    "d05-dialogue-2": {
+      "date": "2026-11-29",
+      "controller": "46335218226/1",
+      "status": "dispatched"
     }
   }
 }
