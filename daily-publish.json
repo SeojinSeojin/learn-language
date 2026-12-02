@@ -216,8 +216,10 @@
     "d05-vocab-1": {
       "date": "2026-11-29",
       "controller": "46335218226/2",
-      "status": "uploading",
-      "runId": 46981452619
+      "status": "published",
+      "runId": 46981452619,
+      "videoId": "r9uH6zdo6oA",
+      "visibility": "public"
     },
     "d05-vocab-2": {
       "date": "2026-11-29",
