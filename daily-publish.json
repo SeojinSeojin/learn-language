@@ -192,8 +192,10 @@
     "d05-dialogue-1": {
       "date": "2026-11-29",
       "controller": "46335218226/2",
-      "status": "uploading",
-      "runId": 46979032982
+      "status": "published",
+      "runId": 46979032982,
+      "videoId": "4YJGjLXx2Bg",
+      "visibility": "public"
     },
     "d05-dialogue-2": {
       "date": "2026-11-29",
