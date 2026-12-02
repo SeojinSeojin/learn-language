@@ -191,9 +191,8 @@
     },
     "d05-dialogue-1": {
       "date": "2026-11-29",
-      "controller": "46335218226/1",
-      "status": "failed",
-      "runId": 46335436118
+      "controller": "46335218226/2",
+      "status": "dispatched"
     },
     "d05-dialogue-2": {
       "date": "2026-11-29",
