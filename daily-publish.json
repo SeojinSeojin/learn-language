@@ -256,8 +256,10 @@
     "d10-dialogue-3": {
       "date": "2026-12-04",
       "controller": "47464584695/1",
-      "status": "uploading",
-      "runId": 47465708427
+      "status": "published",
+      "runId": 47465708427,
+      "videoId": "RWdgn-nwZYQ",
+      "visibility": "public"
     }
   }
 }
