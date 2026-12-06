@@ -296,8 +296,10 @@
     "d11-dialogue-2": {
       "date": "2026-12-05",
       "controller": "47591212374/1",
-      "status": "uploading",
-      "runId": 47591981679
+      "status": "published",
+      "runId": 47591981679,
+      "videoId": "sbkkeLJaP00",
+      "visibility": "public"
     }
   }
 }
