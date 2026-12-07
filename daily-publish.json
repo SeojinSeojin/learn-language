@@ -328,6 +328,11 @@
       "controller": "47591212374/1",
       "status": "failed",
       "runId": 47593507870
+    },
+    "d12-dialogue-1": {
+      "date": "2026-12-06",
+      "controller": "47728607847/1",
+      "status": "dispatched"
     }
   }
 }
