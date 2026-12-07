@@ -356,8 +356,10 @@
     "d12-vocab-1": {
       "date": "2026-12-06",
       "controller": "47728607847/1",
-      "status": "uploading",
-      "runId": 47730387841
+      "status": "published",
+      "runId": 47730387841,
+      "videoId": "cgHs1vg4vx8",
+      "visibility": "public"
     }
   }
 }
