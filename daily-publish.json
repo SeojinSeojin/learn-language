@@ -352,6 +352,11 @@
       "runId": 47729911371,
       "videoId": "nPF5L7nJ-sI",
       "visibility": "public"
+    },
+    "d12-vocab-1": {
+      "date": "2026-12-06",
+      "controller": "47728607847/1",
+      "status": "dispatched"
     }
   }
 }
