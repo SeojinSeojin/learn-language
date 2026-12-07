@@ -348,8 +348,10 @@
     "d12-dialogue-3": {
       "date": "2026-12-06",
       "controller": "47728607847/1",
-      "status": "uploading",
-      "runId": 47729911371
+      "status": "published",
+      "runId": 47729911371,
+      "videoId": "nPF5L7nJ-sI",
+      "visibility": "public"
     }
   }
 }
