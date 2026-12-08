@@ -396,8 +396,10 @@
     "d14-dialogue-3": {
       "date": "2026-12-08",
       "controller": "48002810307/1",
-      "status": "uploading",
-      "runId": 48004760975
+      "status": "published",
+      "runId": 48004760975,
+      "videoId": "mFWxHwiuchU",
+      "visibility": "public"
     }
   }
 }
