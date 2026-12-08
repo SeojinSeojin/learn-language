@@ -388,8 +388,10 @@
     "d14-dialogue-2": {
       "date": "2026-12-08",
       "controller": "48002810307/1",
-      "status": "uploading",
-      "runId": 48003963689
+      "status": "published",
+      "runId": 48003963689,
+      "videoId": "91HSNnSPpWY",
+      "visibility": "public"
     }
   }
 }
