@@ -420,8 +420,10 @@
     "d14-vocab-3": {
       "date": "2026-12-08",
       "controller": "48002810307/1",
-      "status": "uploading",
-      "runId": 48006528751
+      "status": "published",
+      "runId": 48006528751,
+      "videoId": "Fs8J6vZrZ-I",
+      "visibility": "public"
     }
   }
 }
